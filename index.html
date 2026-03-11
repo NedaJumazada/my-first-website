@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200">
+<title>Fresh Zone</title>
+
+<style>
+
+body{
+   
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+main{
+    width:1200px;
+    margin:0 auto;
+}
+
+
+header{
+    width:1100px;
+    margin:0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.title{
+    font-family: Broadway, cursive;
+}
+
+.fresh{ color:#d75400; }
+.zone{ color:#525037; }
+
+nav ul{
+    list-style-type: none;
+    margin:0;
+    padding:0;
+}
+
+nav ul li{
+    display:inline;
+}
+
+nav ul li a{
+    color:#525037;
+    text-decoration:none;
+    margin:25px;
+}
+
+nav ul li a.active{
+    background-color:#ba3b34;
+    color:white;
+    padding:10px;
+}
+
+
+.two-column{
+    display:flex;
+    width:1100px;
+    margin:0 auto;
+    padding:40px 0;
+}
+
+.orange-image{
+    height:320px;
+    width:460px;
+    margin-right:50px;
+}
+
+.p1{
+    width:400px;
+}
+
+.link span{
+    background-color:#525037;
+    color:white;
+    padding:5px 10px;
+    margin-right:5px;
+}
+
+.a1{
+    background-color:#ba3b34;
+}
+
+
+.paragraph{
+    display:flex;
+    width:1100px;
+    margin:0 auto;
+    padding:40px 0;
+}
+
+.p-left{
+    width:540px;
+    padding:20px;
+}
+
+.p-right{
+    width:540px;
+    padding:20px;
+}
+
+.tiny-p{
+    font-family:Garamond;
+    font-size:26px;
+}
+
+.color1,
+.color2,
+.color3{
+    color:#d75400;
+}
+
+.list1,
+.list2{
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.list1 li::before,
+.list2 li::before{
+    content: "✔";
+    color: #d75400;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+
+.G-header{
+    width:1100px;
+    margin:0 auto;
+    padding:20px 0;
+}
+
+.G-container{
+    display:flex;
+    width:1100px;
+    margin:0 auto;
+    gap:20px;
+    padding:20px 0;
+}
+
+.Gallery2{
+    width:260px;
+}
+
+.Gallery2 img{
+    width:100%;
+}
+
+/* FOOTER */
+footer{
+    background-color:#393631;
+    color:white;
+    padding:20px;
+    text-align:center;
+    font-family:Garamond;
+}
+
+.footer-color{
+    color:#d75400;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1 class="title">
+<span class="fresh">FRESH</span>
+<span class="zone">ZONE</span>
+</h1>
+
+<nav>
+<ul>
+<li><a href="#" class="active">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Contact</a></li>
+<li><a href="#">Blog</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<section class="two-column">
+
+<img src="orange.jpg" alt="Orange" class="orange-image">
+
+<div>
+<h2>Dolor sit amet</h2>
+
+<p class="p1">
+Pellentesque quis velit augue, sit amet ultrices dui. 
+Aenean eget nisi quis est pulvinar sagittis. 
+Fusce congue dignissim libero sed vulputate.
+Donec in massa ac lacus laoreet gravida non quis velit ac scelerisque.
+<br><br>
+<a href="#" style="text-decoration:none; color:#ba3b34">read more...</a>
+</p>
+
+<div class="link">
+<span>&larr;</span>
+<span class="a1">1</span>
+<span>2</span>
+<span>3</span>
+<span>&rarr;</span>
+</div>
+
+</div>
+</section>
+
+<section class="paragraph">
+
+<div class="p-left">
+
+<h2 class="tiny-p">Recent Post: Phasellus lobortis faucibus</h2>
+<p>By Peter / May 16th, 2048 in 3D Animation</p>
+
+<img src="chili.jpg" width="200">
+
+<p><i class="color1">
+Morbi orci tellus, accumsan a posuere in, porta vitae velit. 
+Fusce id augue ligula. Proin placerat nulla ac quam
+</i></p>
+
+<p>
+<i class="color3">Fresh Zone</i> is free css template 
+provided by templatemo.com for your personal or commercial websites. 
+Sed eu libero in risus porta porttitor id rhoncus dui. 
+Maecenas porttitor nunc a nisi consectetur porttitor. 
+In eget rutrum augue. Cras condimentum pellentesque justo luctus egestas. 
+In a arcu magna. Ut nisi sapien, dapibus ut lacinia ut, cursus nec sapien. 
+Nunc facilisis auctor metus, at mollis dictum sit amet.
+Validate <i class="color2">XHTML</i> & <i class="color2">CSS.</i>
+</p>
+
+</div>
+
+<div class="p-right">
+
+<h2 class="tiny-p">Recent Post: Integer hendrerit sapien ut</h2>
+
+<p>
+<i>
+Donec ultricies suscipit libero, sed dapibus purus pretium adipiscing. 
+Nulla facilisi. Vestibulum in neque quis feugiat sit amet ut odio.
+</i>
+</p>
+
+<p>
+Nunc venenatis nunc sed tellus dictum quis consectetur augue tristique. 
+Aliquam aliquam lacus eros, ut cursus augue. 
+Nullam porttitor rhoncus tortor, ac ornare ipsum congue sed.
+</p>
+
+<ul class="list1">
+<li>Nunc id pulvinar ante</li>
+<li>Nunc id pulvinar ante</li>
+<li>Nunc id pulvinar ante</li>
+<li>Nunc id pulvinar ante</li>
+</ul>
+
+<ul class="list2">
+<li>Venenatis nunc sed tellus</li>
+<li>Venenatis nunc sed tellus</li>
+<li>Venenatis nunc sed tellus</li>
+<li>Venenatis nunc sed tellus</li>
+</ul>
+
+</div>
+</section>
+
+<h2 class="G-header">Food Gallery</h2>
+
+<section class="G-container">
+
+<div class="Gallery2">
+<img src="chili.jpg">
+<h4>Web Design</h4>
+<p><em>Donec sit amet sem in interdum ac in arcu. Nulla porttitor pharetra, venenatis.</em></p>
+</div>
+
+<div class="Gallery2">
+<img src="strawberry.jpg">
+<h4>Web Design</h4>
+<p><em>Donec sit amet sem in interdum ac in arcu. Nulla porttitor pharetra, venenatis.</em></p>
+</div>
+
+<div class="Gallery2">
+<img src="coffee.jpg">
+<h4>Web Design</h4>
+<p><em>Donec sit amet sem in interdum ac in arcu. Nulla porttitor pharetra, venenatis.</em></p>
+</div>
+
+<div class="Gallery2">
+<img src="tomato.jpg">
+<h4>Web Design</h4>
+<p><em>Donec sit amet sem in interdum ac in arcu. Nulla porttitor pharetra, venenatis.</em></p>
+</div>
+
+</section>
+
+<footer>
+<i class="footer-color">Copyright &copy;</i>
+2026 Fresh Zone , Website Templates 
+<i class="footer-color"> Made by </i> Neda Jumazada
+</footer>
+
+</main>
+
+</body>
+</html>
